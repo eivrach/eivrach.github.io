@@ -1,6 +1,6 @@
 +++
 title = 'BLOCKCHAIN'
-date = '2026-20-19T23:59:45+05:00'
+date = '2026-11-27T14:00:00+05:00'
 draft = false
 +++
 
@@ -56,40 +56,64 @@ One the Block is full, the block's data is run through **CRYPTOGRAPHIC HASH FUNC
 
 This is the first and the sole step where a person decides to send cryptocurrency to another person.
 
-###### a- CREATION : The sender enters the amount and the receiver's address.
+###### a- CREATION :
 
-###### b- SIGNING : The sender uses their private key to digitally sign the transaction. This proves that the transaction is authorized by the sender.
+ The sender enters the amount and the receiver's address.
 
-###### c- BROADCASTING : The signed transaction is then sent to the blockchain network so the other computers or nodes can receive it.
+###### b- SIGNING : 
+
+The sender uses their private key to digitally sign the transaction. This proves that the transaction is authorized by the sender.
+
+###### c- BROADCASTING : 
+
+The signed transaction is then sent to the blockchain network so the other computers or nodes can receive it.
 
 
 ##### 2- TRANSACTION PROPAGATION (SHARING A TRANSACTION)
 
 In this step, the transaction is shared with the computers (nodes) in the blockchain network.
 
-###### a- NODE COMMUNICATION : Computers in the network receives the transaction and check it.
+###### a- NODE COMMUNICATION : 
 
-###### b- TRANSACTION POOL (MEMPOOL) : Valid transactions are temporarily stored in a waiting area called **MEMPOOL**.
+Computers in the network receives the transaction and check it.
 
-###### c- VALIDATION BY NODES : Nodes check whether the transaction follow the rules such as whether the seder has enough funds.
+###### b- TRANSACTION POOL (MEMPOOL) : 
+
+Valid transactions are temporarily stored in a waiting area called **MEMPOOL**.
+
+###### c- VALIDATION BY NODES : 
+
+Nodes check whether the transaction follow the rules such as whether the seder has enough funds.
 
 
 ##### 3- MINING AND CONFIRMATION (APPROVING THE TRANSACTIONS)
 
-###### a- MINING PROCESS : Miner(Participants who create blocks in Proof of Work) collects transactions from the **MEMPOOL** and attempt to include them in a new block by cryptographic puzzles.
+###### a- MINING PROCESS : 
 
-###### b- CONSENSUS MECHANISM : Computers in the network agree that the new block follows the blockchain rules. This agreement is called **CONSENSUS**.
+Miner(Participants who create blocks in Proof of Work) collects transactions from the **MEMPOOL** and attempt to include them in a new block by cryptographic puzzles.
 
-###### c- ADDING TO BLOCKCHAIN : Once the block is accepted, it is then added to the blockchain and the transaction get it's first confirmation.
+###### b- CONSENSUS MECHANISM : 
+
+Computers in the network agree that the new block follows the blockchain rules. This agreement is called **CONSENSUS**.
+
+###### c- ADDING TO BLOCKCHAIN : 
+
+Once the block is accepted, it is then added to the blockchain and the transaction get it's first confirmation.
 
 
 ##### 4- TRANSACTION PROCESS (COMPLETING THE TRANSACTIONS)
 
-###### a- RECORDING ON BLOCKCHAIN : The transaction is then permanently recorded in the blockchain.
+###### a- RECORDING ON BLOCKCHAIN : 
 
-###### b- IMMUTABILITY : Once recorded and confirmed, the transaction cannot be normally changed or deleted.
+The transaction is then permanently recorded in the blockchain.
 
-###### c- TRANSACTION FEE : Miners receive transaction fees as a reward of processing transactions in the Proof of Work systems (A consensus mechanism used in blockchain to verify transactions and add new blocks to the blockchain).
+###### b- IMMUTABILITY :
+
+ Once recorded and confirmed, the transaction cannot be normally changed or deleted.
+
+###### c- TRANSACTION FEE :
+
+ Miners receive transaction fees as a reward of processing transactions in the Proof of Work systems (A consensus mechanism used in blockchain to verify transactions and add new blocks to the blockchain).
 
 ## ADVANTAGES OF BLOCKCHAIN
 
@@ -152,8 +176,6 @@ Some Blockchain systems require a large amount of electricity to verify transact
 #### 4- TIME CONSUMING 
 
 Adding a new block to blockchain requires time. Miners perform many calculations to find the correct nonance value (a number that miners try repeatedly to find a valid hash). This process takes time and computing power. As a result may take longer time to confirm
-
-## CONCLUSION 
 
 ## Conclusion
 
