@@ -101,9 +101,9 @@ No ads. No noise. Just thoughts, learning, and curiosity.&lt;/p&gt;</description
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/archives/</link>
+      <link>http://localhost:1313/tech-insights/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/archives/</guid>
+      <guid>http://localhost:1313/tech-insights/</guid>
       <description>&lt;!-- raw HTML omitted --&gt;
 &lt;!-- raw HTML omitted --&gt;
 &lt;!-- raw HTML omitted --&gt;
@@ -116,10 +116,10 @@ No ads. No noise. Just thoughts, learning, and curiosity.&lt;/p&gt;</description
 &lt;!-- raw HTML omitted --&gt;
 &lt;!-- raw HTML omitted --&gt;
 &lt;!-- raw HTML omitted --&gt;
-&lt;pre&gt;&lt;code&gt;&amp;lt;div class=&amp;quot;archive-entry&amp;quot;&amp;gt;
-  &amp;lt;h3 class=&amp;quot;archive-entry-title entry-hint-parent&amp;quot;&amp;gt;Firstpost
+&lt;pre&gt;&lt;code&gt;&amp;lt;div class=&amp;quot;tech-insights-entry&amp;quot;&amp;gt;
+  &amp;lt;h3 class=&amp;quot;tech-insights-entry-title entry-hint-parent&amp;quot;&amp;gt;Firstpost
   &amp;lt;/h3&amp;gt;
-  &amp;lt;div class=&amp;quot;archive-meta&amp;quot;&amp;gt;&amp;lt;span title=&amp;quot;2026-02-27 09:43:45 +0500 PKT&amp;quot;&amp;gt;February 27, 2026&amp;lt;/span&amp;gt;&amp;amp;nbsp;·&amp;amp;nbsp;1 min&amp;lt;/div&amp;gt;
+  &amp;lt;div class=&amp;quot;tech-insights-meta&amp;quot;&amp;gt;&amp;lt;span title=&amp;quot;2026-02-27 09:43:45 +0500 PKT&amp;quot;&amp;gt;February 27, 2026&amp;lt;/span&amp;gt;&amp;amp;nbsp;·&amp;amp;nbsp;1 min&amp;lt;/div&amp;gt;
   &amp;lt;a class=&amp;quot;entry-link&amp;quot; aria-label=&amp;quot;post link to Firstpost&amp;quot; href=&amp;quot;http://localhost:1313/posts/firstpost/&amp;quot;&amp;gt;&amp;lt;/a&amp;gt;
 &amp;lt;/div&amp;gt;
 &lt;/code&gt;&lt;/pre&gt;
